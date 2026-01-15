@@ -1,0 +1,27 @@
+{
+    "session_start": 1767111151.6152563,
+    "session_end": 1767111207.107493,
+    "total_frames": 219,
+    "emotion_stats": {
+        "Happy": 85,
+        "Neutral": 121,
+        "Sad": 37
+    },
+    "settings": {
+        "show_confidence": true,
+        "show_fps": true,
+        "show_bbox": true,
+        "show_stats": false,
+        "min_confidence": 0.4,
+        "smoothing_size": 10,
+        "camera_index": 0,
+        "skip_frames": 3,
+        "camera_width": 640,
+        "camera_height": 480,
+        "theme": "dark",
+        "detection_method": "haar",
+        "save_session_data": true,
+        "confidence_calibration": 1.0,
+        "enable_recording": false
+    }
+}
